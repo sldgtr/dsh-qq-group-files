@@ -1,0 +1,9 @@
+# dsh-qq-group-files: one native Host plugin row, no MCP client needed.
+# id is the row identity; name is the module specifier the Loader imports.
+- insert:
+    - id: dsh-qq-group-files
+      name: dsh-qq-group-files
+      config:
+        onebotUrl: http://127.0.0.1:3000
+        # accessToken: "set-in-your-local-config-only"
+        # downloadDir: "C:\\path\\to\\QQGroupFiles"

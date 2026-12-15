@@ -1,0 +1,43 @@
+{
+  "name": "dsh-qq-group-files",
+  "version": "1.0.0",
+  "description": "Native zero-dependency DSH Cordis plugin for browsing and downloading QQ group files via the OneBot v11 HTTP API.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check index.js"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "qq",
+    "onebot"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

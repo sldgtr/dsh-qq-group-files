@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QQ 群文件",
+    "description": "通过本机 OneBot v11 HTTP 服务查询 QQ 群与群文件夹、获取文件直链并下载群文件。"
+  }
+}
