@@ -68,7 +68,7 @@ plugin_manager(action="install_bundle", target="<absolute path to dsh-qq-group-f
 
 典型流程：`qq_health_check` → `qq_list_groups` → `qq_list_group_files` → `qq_get_file_url` / `qq_download_group_file`。
 
-## 与 [qq-group-files-mcp](https://github.com/213846132-byte/qq-group-files-mcp) 的差异
+## 与 [qq-group-files-mcp](https://github.com/sldgtr/qq-group-files-mcp) 的差异
 
 - 原生插件不需要拉起 MCP stdio 子进程，工具名直接是 `qq_*`；在 DSH 的 MCP 客户端配置下工具名是 `mcp__qq-group-files__qq_*`。
 - 为保持零依赖白名单（仅 `fetch` 与 `node:fs` / `node:path` / `node:os`），`qq_download_group_file` 不做 `.zip` 自动解压；需要 `auto_extract_zip` 时请使用 `qq-group-files-mcp`。

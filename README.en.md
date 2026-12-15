@@ -68,7 +68,7 @@ Keep real tokens in local configuration or environment variables, never in git.
 
 Typical flow: `qq_health_check` → `qq_list_groups` → `qq_list_group_files` → `qq_get_file_url` / `qq_download_group_file`.
 
-## Differences from [qq-group-files-mcp](https://github.com/213846132-byte/qq-group-files-mcp)
+## Differences from [qq-group-files-mcp](https://github.com/sldgtr/qq-group-files-mcp)
 
 - The native plugin needs no MCP stdio subprocess; tool names are plain `qq_*` (under DSH's MCP client they appear as `mcp__qq-group-files__qq_*`).
 - To keep the strict zero-dependency allowlist (`fetch` plus `node:fs` / `node:path` / `node:os`), `qq_download_group_file` does not auto-extract `.zip` archives; use `qq-group-files-mcp` when you need `auto_extract_zip`.
